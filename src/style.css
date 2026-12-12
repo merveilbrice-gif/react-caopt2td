@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+      font-family: system-ui, sans-serif;
+        background: #f1f5f4;
+          color: #1f2937;
+            line-height: 1.5;
+            }
+            #root {
+              max-width: 640px;
+                margin: 0 auto;
+                }
+                h2, h3 {
+                  color: #0f766e;
+                  }
+                  button {
+                    background: #0f766e;
+                      color: #fff;
+                        border: none;
+                          border-radius: 8px;
+                            padding: 10px 14px;
+                              font-size: 15px;
+                                margin: 2px 0;
+                                }
+                                button:disabled {
+                                  background: #cbd5e1;
+                                    color: #64748b;
+                                    }
+                                    input, textarea, select {
+                                      width: 100%;
+                                        box-sizing: border-box;
+                                          padding: 10px;
+                                            border: 1px solid #cbd5e1;
+                                              border-radius: 8px;
+                                                margin: 4px 0;
+                                                  font-size: 15px;
+                                                    font-family: inherit;
+                                                      background: #fff;
+                                                      }
+                                                      a {
+                                                        color: #0f766e;
+                                                          font-weight: 600;
+                                                          }
+                                                          hr {
+                                                            border: none;
+                                                              border-top: 1px solid #d1d5db;
+                                                              }
+
+
+                                                              body::before {
+                                                                  content: "Family and Job by WMB";
+                                                                    display: block;
+                                                                      background: #0f766e;
+                                                                        color: #fff;
+                                                                          font-size: 20px;
+                                                                            font-weight: 700;
+                                                                              text-align: center;
+                                                                                padding: 14px;
+                                                                                  letter-spacing: 0.5px;
+                                                                                  }
+                                                              
